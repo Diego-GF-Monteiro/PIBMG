@@ -1,0 +1,43 @@
+.header {
+  background-color: #000;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 20px 8%;
+  gap: 16px 32px;
+  border: 4px solid orange;
+}
+
+.header-img {
+  width: 160px;
+  height: auto;
+}
+
+.header-nav {
+  display: flex;
+  gap: 32px;
+}
+
+.header-nav-items{
+  font-size: 1.4rem;
+  line-height: 1.5;
+  font-weight: bold;
+  color: #ccc;
+  border-bottom: 4px solid transparent;
+  cursor: pointer;
+}
+
+.header-nav-items:hover {
+  border-bottom-color: #FF8F00;
+  transform: translateX(5px);
+}
+
+.header-a {
+  font-family: var(--fonte-titulo);
+  font-weight: bold;
+  font-size: 3rem;
+  line-height: 1.25;
+  color: #FF8F00;
+}
